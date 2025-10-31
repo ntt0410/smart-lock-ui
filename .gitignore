@@ -41,3 +41,10 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Custom: API / Config files chứa baseURL hoặc key
+src/services/api.js
+src/services/api.ts
+src/services/socketService.ts
+src/config/
+config/
